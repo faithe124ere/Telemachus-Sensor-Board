@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+" _18,  _17,  _16,  _15",PinHeader_1x01_P2.54mm_Vertical,4,Conn_01x01,
+ _14,PinHeader_1x06_P2.54mm_Vertical,1,Accel6,
+ _13,PinHeader_1x04_P2.54mm_Vertical,1,Accel4,
+C1,0805,1, ,C1691
+J10,PinHeader_1x07_P2.54mm_Vertical,1,Baro7,
+J8,PinHeader_1x06_P2.54mm_Vertical,1,imuspi,
+J9,PinHeader_1x06_P2.54mm_Vertical,1, ,

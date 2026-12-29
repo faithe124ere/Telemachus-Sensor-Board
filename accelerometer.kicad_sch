@@ -688,7 +688,7 @@
 		(instances
 			(project "daughterboard"
 				(path "/d1ef8286-4d51-4db6-a8fc-9d224208373b/2b93cbe4-b03e-4185-81aa-d1a023e73407"
-					(reference "J1")
+					(reference "J00")
 					(unit 1)
 				)
 			)
@@ -788,7 +788,7 @@
 		(instances
 			(project "daughterboard"
 				(path "/d1ef8286-4d51-4db6-a8fc-9d224208373b/2b93cbe4-b03e-4185-81aa-d1a023e73407"
-					(reference "J2")
+					(reference "J000")
 					(unit 1)
 				)
 			)

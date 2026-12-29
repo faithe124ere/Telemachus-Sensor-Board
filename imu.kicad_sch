@@ -466,7 +466,7 @@
 			)
 			(project "daughterboard"
 				(path "/d1ef8286-4d51-4db6-a8fc-9d224208373b/f12642a7-9860-4286-80a7-2d34ace76322"
-					(reference "J4")
+					(reference "J000000")
 					(unit 1)
 				)
 			)
@@ -566,7 +566,7 @@
 			)
 			(project "daughterboard"
 				(path "/d1ef8286-4d51-4db6-a8fc-9d224208373b/f12642a7-9860-4286-80a7-2d34ace76322"
-					(reference "J3")
+					(reference "J00000")
 					(unit 1)
 				)
 			)

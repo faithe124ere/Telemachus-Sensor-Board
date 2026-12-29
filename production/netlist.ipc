@@ -1,0 +1,75 @@
+P  JOB   daughterboard                                                          
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 /daughterboard/Accelerometer/GND                                  
+P  NNAMEM0001 /daughterboard/Accelerometer/GND_ALT                              
+P  NNAMEM0002 /daughterboard/Accelerometer/SCL                                  
+P  NNAMEM0003 /daughterboard/Accelerometer/SDL                                  
+P  NNAMEM0004 /daughterboard/Accelerometer/VIN                                  
+P  NNAMEM0005 unconnected-(J10-Pin_1-Pad1)                                      
+P  NNAMEM0006 unconnected-(J10-Pin_3-Pad3)                                      
+P  NNAMEM0007 unconnected-(J10-Pin_6-Pad6)                                      
+P  NNAMEM0008 unconnected-(J6-Pin_1-Pad1)                                       
+P  NNAMEM0009 unconnected-(J6-Pin_2-Pad2)                                       
+P  NNAMEM000A unconnected-(J6-Pin_3-Pad3)                                       
+P  NNAMEM000B unconnected-(J7-Pin_1-Pad1)                                       
+P  NNAMEM000C unconnected-(J7-Pin_5-Pad5)                                       
+P  NNAMEM000D unconnected-(J8-Pin_1-Pad1)                                       
+P  NNAMEM000E unconnected-(J8-Pin_2-Pad2)                                       
+P  NNAMEM000F unconnected-(J8-Pin_3-Pad3)                                       
+P  NNAMEM000G unconnected-(J8-Pin_4-Pad4)                                       
+P  NNAMEM000H unconnected-(J8-Pin_5-Pad5)                                       
+P  NNAMEM000I unconnected-(J8-Pin_6-Pad6)                                       
+P  NNAMEM000J unconnected-(J9-Pin_1-Pad1)                                       
+P  NNAMEM000K unconnected-(J9-Pin_5-Pad5)                                       
+317M0000            J9    -4    D0394PA00X+047746Y-043118X0669Y0000R000 S0      
+317M0000            J10   -5    D0394PA00X+047726Y-055591X0669Y0000R000 S0      
+327M0000            C1    -2          A01X+043829Y-061024X0463Y0571R000 S2      
+317M0000                  -1    D0394PA00X+044327Y-062303X0669Y0669R270 S0      
+317M0000                  -4    D0394PA00X+042726Y-031583X0669Y0000R000 S0      
+317M0001                  -4    D0394PA00X+047726Y-030563X0669Y0000R000 S0      
+317M0002            J9    -3    D0394PA00X+047746Y-042118X0669Y0000R000 S0      
+317M0002                  -1    D0394PA00X+046134Y-062303X0669Y0669R270 S0      
+317M0002            J10   -4    D0394PA00X+047726Y-054591X0669Y0000R000 S0      
+317M0002                  -3    D0394PA00X+047726Y-029563X0669Y0000R000 S0      
+317M0003            J9    -2    D0394PA00X+047746Y-041118X0669Y0000R000 S0      
+317M0003            J10   -2    D0394PA00X+047726Y-052591X0669Y0000R000 S0      
+317M0003                  -1    D0394PA00X+047941Y-062303X0669Y0669R270 S0      
+317M0003                  -2    D0394PA00X+047726Y-028563X0669Y0000R000 S0      
+317M0004            J9    -6    D0394PA00X+047746Y-045118X0669Y0000R000 S0      
+317M0004                  -1    D0394PA00X+042520Y-062303X0669Y0669R270 S0      
+317M0004            J10   -7    D0394PA00X+047726Y-057591X0669Y0000R000 S0      
+327M0004            C1    -1          A01X+043012Y-061024X0463Y0571R000 S2      
+317M0004                  -6    D0394PA00X+047726Y-032563X0669Y0000R000 S0      
+317M0005            J10   -1    D0394PA00X+047726Y-051591X0669Y0669R000 S0      
+317M0006            J10   -3    D0394PA00X+047726Y-053591X0669Y0000R000 S0      
+317M0007            J10   -6    D0394PA00X+047726Y-056591X0669Y0000R000 S0      
+317M0008                  -1    D0394PA00X+042726Y-028583X0669Y0669R000 S0      
+317M0009                  -2    D0394PA00X+042726Y-029583X0669Y0000R000 S0      
+317M000A                  -3    D0394PA00X+042726Y-030583X0669Y0000R000 S0      
+317M000B                  -1    D0394PA00X+047726Y-027563X0669Y0669R000 S0      
+317M000C                  -5    D0394PA00X+047726Y-031563X0669Y0000R000 S0      
+317M000D            J8    -1    D0394PA00X+042726Y-040118X0669Y0669R000 S0      
+317M000E            J8    -2    D0394PA00X+042726Y-041118X0669Y0000R000 S0      
+317M000F            J8    -3    D0394PA00X+042726Y-042118X0669Y0000R000 S0      
+317M000G            J8    -4    D0394PA00X+042726Y-043118X0669Y0000R000 S0      
+317M000H            J8    -5    D0394PA00X+042726Y-044118X0669Y0000R000 S0      
+317M000I            J8    -6    D0394PA00X+042726Y-045118X0669Y0000R000 S0      
+317M000J            J9    -1    D0394PA00X+047746Y-040118X0669Y0669R000 S0      
+317M000K            J9    -5    D0394PA00X+047746Y-044118X0669Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-034083X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-026083X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-050591X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-050591X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-038618X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-046618X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-046618X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-038618X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-058591X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-058591X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+047726Y-026083X1339Y0000R000 S0      
+317N/C                    -1    D1063PA00X+042726Y-034083X1339Y0000R000 S0      
+999                                                                             
